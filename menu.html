@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu • Festiva</title>
+<meta name="description" content="Festiva, bar-restaurant : cuisine savoureuse, cocktails et événements dans un cadre élégant. Découvrez le menu et réservez votre table.">
+<meta name="theme-color" content="#0d0d0d">
+
+<!-- Favicon sans fichier (SVG intégré) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23d7141a'/%3E%3Ctext x='50' y='72' font-size='64' font-weight='800' text-anchor='middle' fill='white' font-family='Arial,sans-serif'%3EF%3C/text%3E%3C/svg%3E">
+
+<!-- Aperçu du lien (WhatsApp, Facebook…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Festiva">
+<meta property="og:title" content="Festiva • Bar Restaurant">
+<meta property="og:description" content="Une expérience culinaire dans un cadre élégant. Découvrez notre menu et réservez votre table.">
+<meta property="og:image" content="https://TON-PSEUDO.github.io/festiva/images/og.jpg">
+<meta property="og:url" content="https://TON-PSEUDO.github.io/festiva/">
+<meta property="og:locale" content="fr_FR">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <i class="fa-solid fa-utensils"></i>
+      <div>
+        <span class="logo__name">FESTIVA</span>
+        <span class="logo__sub">BAR • RESTAURANT</span>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <ul class="nav__list">
+        <li><a href="index.html" class="nav__link">Accueil</a></li>
+        <li><a href="menu.html" class="nav__link active">Menu</a></li>
+        <li><a href="index.html#galerie" class="nav__link">Galerie</a></li>
+        <li><a href="index.html#pourquoi" class="nav__link">Pourquoi nous ?</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+        <li class="nav__cta">
+          <a href="contact.html" class="btn btn--red btn--small">
+            <i class="fa-regular fa-calendar-check"></i> Réserver une table
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <a href="contact.html" class="btn btn--red btn--small">
+      <i class="fa-regular fa-calendar-check"></i> Réserver une table
+    </a>
+
+    <button class="burger" aria-label="Ouvrir le menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- ========== BANNIÈRE ========== -->
+  <section class="page-hero">
+    <p class="hero__script">Découvrez</p>
+    <h1 class="page-hero__title">Notre menu</h1>
+    <p class="page-hero__text">Des plats préparés avec passion, pour tous les goûts.</p>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section class="menu">
+    <div class="menu__tabs" id="menuTabs"></div>
+    <div class="menu__grid" id="menuGrid"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo">
+          <i class="fa-solid fa-utensils"></i>
+          <div>
+            <span class="logo__name">FESTIVA</span>
+            <span class="logo__sub">BAR • RESTAURANT</span>
+          </div>
+        </a>
+        <p class="footer__slogan">Le goût du partage...</p>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Contactez-nous</h3>
+        <ul class="footer__list">
+          <li><i class="fa-solid fa-phone"></i> +237 6 12 34 56 78</li>
+          <li><i class="fa-regular fa-envelope"></i> contact@festiva.cm</li>
+          <li><i class="fa-solid fa-location-dot"></i> Notsé, Togo</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Suivez-nous</h3>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__cta">
+        <a href="contact.html" class="btn btn--red">
+          Réserver une table <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 Festiva. Tous droits réservés.</p>
+      <p><a href="#">Mentions légales</a> <span>|</span> <a href="#">Politique de confidentialité</a></p>
+    </div>
+  </footer>
+   <script src="main.js"></script>
+  <script>
+    /* ----- Données du menu ----- */   
+
+    const categories = [
+      { id: 'tout',            label: 'Tout' },
+      { id: 'plats',           label: 'Plats' },
+      { id: 'grillades',       label: 'Grillades' },
+      { id: 'accompagnements', label: 'Accompagnements' },
+      { id: 'boissons',        label: 'Boissons' },
+      { id: 'desserts',        label: 'Desserts' }
+    ];
+
+    const dishes = [
+      { name: 'Riz jollof au bœuf',  cat: 'plats',           price: 3500, desc: 'Riz parfumé à la tomate, bœuf mijoté.',          icon: 'fa-bowl-food',      img: 'images/jollof.jpg' },
+      { name: 'Poulet rôti',         cat: 'plats',           price: 4500, desc: 'Poulet mariné, rôti et doré.',                   icon: 'fa-drumstick-bite', img: 'images/poulet.jpg' },
+      { name: 'Ndolé aux crevettes', cat: 'plats',           price: 4000, desc: 'Feuilles de ndolé, arachides et crevettes.',     icon: 'fa-bowl-food' },
+      { name: 'Poisson braisé',      cat: 'grillades',       price: 5000, desc: 'Poisson grillé, sauce pimentée et oignons.',     icon: 'fa-fish' },
+      { name: 'Brochettes de suya',  cat: 'grillades',       price: 2500, desc: 'Brochettes épicées grillées au charbon.',        icon: 'fa-fire',           img: 'images/suya.jpg' },
+      { name: 'Plantains frits',     cat: 'accompagnements', price: 1500, desc: 'Plantains mûrs dorés à la poêle.',               icon: 'fa-utensils',       img: 'images/plantain.jpg' },
+      { name: 'Moin-moin',           cat: 'accompagnements', price: 1000, desc: 'Pudding de haricots à la vapeur.',               icon: 'fa-bowl-rice' },
+      { name: 'Jus de bissap',       cat: 'boissons',        price: 1000, desc: 'Fleur d\'hibiscus, glacé et parfumé.',           icon: 'fa-glass-water' },
+      { name: 'Cocktail maison',     cat: 'boissons',        price: 2500, desc: 'Le mélange fruité du bar Festiva.',              icon: 'fa-martini-glass-citrus' },
+      { name: 'Gâteau au chocolat',  cat: 'desserts',        price: 2000, desc: 'Fondant, servi avec des fruits rouges.',         icon: 'fa-cake-candles' },
+      { name: 'Beignets sucrés',     cat: 'desserts',        price: 1000, desc: 'Petits beignets moelleux, saupoudrés de sucre.', icon: 'fa-cookie-bite' }
+    ];
+
+    const tabs = document.getElementById('menuTabs');
+    const grid = document.getElementById('menuGrid');
+
+    /* Affiche les plats d'une catégorie */
+    function showDishes(cat) {
+      const list = cat === 'tout' ? dishes : dishes.filter(d => d.cat === cat);
+
+      grid.innerHTML = list.map(d => `
+        <article class="dish">
+          <div class="dish__img">
+            <i class="fa-solid ${d.icon}"></i>
+${d.img ? `<img loading="lazy" src="${d.img}" alt="${d.name}" onerror="this.remove()">` : ''}            
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">${d.name}</h3>
+            <p class="dish__desc">${d.desc}</p>
+            <div class="dish__foot">
+              <span class="dish__price">${d.price.toLocaleString('fr-FR')} FCFA</span>
+              <a href="contact.html" class="btn btn--red btn--small">Commander</a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    /* Crée les boutons de catégories */
+    tabs.innerHTML = categories.map(c =>
+      `<button class="tab" data-cat="${c.id}">${c.label}</button>`
+    ).join('');
+
+    /* Un seul écouteur pour tous les boutons */
+    tabs.addEventListener('click', e => {
+      const btn = e.target.closest('.tab');
+      if (!btn) return;
+      tabs.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      showDishes(btn.dataset.cat);
+    });
+
+    /* Au chargement : tout afficher */
+    tabs.querySelector('.tab').classList.add('active');
+    showDishes('tout');
+  </script>
+</body>
+</html>

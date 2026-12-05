@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale= 1.0">
+  <title>Festiva • Bar Restaurant</title>
+<meta name="description" content="Festiva, bar-restaurant : cuisine savoureuse, cocktails et événements dans un cadre élégant. Découvrez le menu et réservez votre table.">
+<meta name="theme-color" content="#0d0d0d">
+
+<!-- Favicon sans fichier (SVG intégré) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23d7141a'/%3E%3Ctext x='50' y='72' font-size='64' font-weight='800' text-anchor='middle' fill='white' font-family='Arial,sans-serif'%3EF%3C/text%3E%3C/svg%3E">
+
+<!-- Aperçu du lien (WhatsApp, Facebook…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Festiva">
+<meta property="og:title" content="Festiva • Bar Restaurant">
+<meta property="og:description" content="Une expérience culinaire dans un cadre élégant. Découvrez notre menu et réservez votre table.">
+<meta property="og:image" content="https://TON-PSEUDO.github.io/festiva/images/og.jpg">
+<meta property="og:url" content="https://TON-PSEUDO.github.io/festiva/">
+<meta property="og:locale" content="fr_FR">
+  <!-- Polices : Montserrat (titres), Great Vibes (script), Lora (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <!-- Icônes (Font Awesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== EN-TÊTE ========== -->
+    <header class="header">
+    <a href="index.html" class="logo">
+      <i class="fa-solid fa-utensils"></i>
+      <div>
+        <span class="logo__name">FESTIVA</span>
+        <span class="logo__sub">BAR • RESTAURANT</span>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <ul class="nav__list">
+        <li><a href="index.html" class="nav__link active">Accueil</a></li>
+        <li><a href="menu.html" class="nav__link">Menu</a></li>
+        <li><a href="#galerie" class="nav__link">Galerie</a></li>
+        <li><a href="#pourquoi" class="nav__link">Pourquoi nous ?</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+        <li class="nav__cta">
+          <a href="contact.html" class="btn btn--red btn--small">
+            <i class="fa-regular fa-calendar-check"></i> Réserver une table
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <a href="contact.html" class="btn btn--red btn--small">
+      <i class="fa-regular fa-calendar-check"></i> Réserver une table
+    </a>
+
+    <button class="burger" aria-label="Ouvrir le menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="hero__content">
+      <p class="hero__script">Bienvenue chez Festiva</p>
+      <h1 class="hero__title">Une expérience culinaire dans un cadre élégant.</h1>
+      <p class="hero__text">
+        Savourez une cuisine exceptionnelle,<br>
+        entre amis, en famille ou entre collègues.
+      </p>
+      <div class="hero__buttons">
+        <a href="menu.html" class="btn btn--red"><i class="fa-solid fa-utensils"></i> Voir le menu</a>
+        <a href="contact.html" class="btn btn--outline"><i class="fa-solid fa-phone"></i> Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== À PROPOS + SPÉCIALITÉS ========== -->
+  <section class="about" id="apropos">
+    <div class="about__intro">
+      <p class="label"><span class="label__line"></span> À propos de Festiva</p>
+      <h2 class="about__title">Plus qu'un restaurant, une expérience !</h2>
+      <p class="about__text">
+        Un lieu convivial où la bonne cuisine, les belles rencontres
+        et la détente se rencontrent.
+      </p>
+      <a href="#galerie" class="btn btn--red btn--small">
+        Découvrir plus <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+
+    <div class="specialties">
+      <h2 class="section-title"><span>Nos spécialités</span></h2>
+
+      <div class="cards">
+        <article class="card">
+          <i class="fa-solid fa-bowl-food card__icon"></i>
+          <h3 class="card__title">Cuisine</h3>
+          <p class="card__text">Des plats savoureux préparés avec passion.</p>
+        </article>
+
+        <article class="card">
+          <i class="fa-solid fa-martini-glass-citrus card__icon"></i>
+          <h3 class="card__title">Boissons</h3>
+          <p class="card__text">Cocktails, jus et boissons pour tous les goûts.</p>
+        </article>
+
+        <article class="card">
+          <i class="fa-solid fa-champagne-glasses card__icon"></i>
+          <h3 class="card__title">Événements</h3>
+          <p class="card__text">Un cadre idéal pour célébrer vos moments.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+<section class="gallery" id="galerie">
+ 
+<h2 class="section-title">Galerie</h2>
+
+<div class="gallery__grid">
+  <figure class="gallery__item">
+    <img loading="lazy" src="images/jollof.jpg" alt="Riz jollof au bœuf">
+  </figure>
+  <figure class="gallery__item">
+    <img loading="lazy" src="images/poulet.jpg" alt="Poulet rôti">
+  </figure>
+  <figure class="gallery__item">
+    <img loading="lazy" src="images/suya.jpg" alt="Brochettes de suya grillées">
+  </figure>
+  <figure class="gallery__item">
+    <img loading="lazy" src="images/plantain.jpg" alt="Plantains frits">
+  </figure>
+</div>
+</section>
+
+  <!-- ========== POURQUOI CHOISIR FESTIVA ========== -->
+  <section class="why" id="pourquoi">
+    <h2 class="section-title">Pourquoi choisir Festiva ?</h2>
+
+    <div class="why__grid">
+      <div class="why__item">
+        <i class="fa-regular fa-gem why__icon"></i>
+        <h3 class="why__title">Qualité</h3>
+        <p class="why__text">Des produits frais et une cuisine raffinée.</p>
+      </div>
+      <div class="why__item">
+        <i class="fa-solid fa-users why__icon"></i>
+        <h3 class="why__title">Ambiance</h3>
+        <p class="why__text">Un cadre moderne et convivial.</p>
+      </div>
+      <div class="why__item">
+        <i class="fa-regular fa-star why__icon"></i>
+        <h3 class="why__title">Service</h3>
+        <p class="why__text">Une équipe attentionnée à votre écoute.</p>
+      </div>
+      <div class="why__item">
+        <i class="fa-solid fa-location-dot why__icon"></i>
+        <h3 class="why__title">Proximité</h3>
+        <p class="why__text">Facile d'accès, en plein cœur de la ville.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="footer">
+    <div class="footer__grid">
+
+      <div class="footer__brand">
+        <a href="index.html" class="logo">
+          <i class="fa-solid fa-utensils"></i>
+          <div>
+            <span class="logo__name">FESTIVA</span>
+            <span class="logo__sub">BAR • RESTAURANT</span>
+          </div>
+        </a>
+        <p class="footer__slogan">Le goût du partage...</p>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Contactez-nous</h3>
+        <ul class="footer__list">
+          <li><i class="fa-solid fa-phone"></i> +237 6 12 34 56 78</li>
+          <li><i class="fa-regular fa-envelope"></i> contact@festiva.cm</li>
+          <li><i class="fa-solid fa-location-dot"></i> Notsé, Togo</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Suivez-nous</h3>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__cta">
+        <a href="contact.html" class="btn btn--red">
+          Réserver une table <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 Festiva. Tous droits réservés.</p>
+      <p><a href="#">Mentions légales</a> <span>|</span> <a href="#">Politique de confidentialité</a></p>
+    </div>
+  </footer>
+
+     <script src="main.js"></script>
+</body>
+</html>
